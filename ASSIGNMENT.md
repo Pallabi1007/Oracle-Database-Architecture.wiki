@@ -1,9 +1,9 @@
 # 1. Create pfile from spfile to location '/home/oracle/init<sid.ora>'
 <img width="1920" height="1012" alt="q1 1" src="https://github.com/user-attachments/assets/ebb2fbb6-6188-4cf6-8793-1bf41e9c2c5a" />
 <img width="1920" height="1012" alt="q1 2" src="https://github.com/user-attachments/assets/a8f20563-44ed-4f9c-9aa3-735980d25cc7" />
-# 2. Create password file with sys password as oracle1
+## 2. Create password file with sys password as oracle1
 <img width="1920" height="1012" alt="q2" src="https://github.com/user-attachments/assets/d6a9acc9-5f1e-48bb-ba3c-f3bce21b778e" />
-# 3. Create parameterfile in different location /u01 & start the DB to up and running condition.
+### 3. Create parameterfile in different location /u01 & start the DB to up and running condition.
 <img width="1920" height="847" alt="q3 1" src="https://github.com/user-attachments/assets/7c3b4b6f-bcc4-4d88-b2db-32f902ca7861" />
 # 4. How to check all parameters associated with database?
 <img width="1920" height="1012" alt="q4 1" src="https://github.com/user-attachments/assets/d448cd9c-3973-42a9-b557-8c27f613ca3d" />
