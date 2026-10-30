@@ -1,0 +1,43 @@
+# Prerequisites
+
+<img width="1920" height="244" alt="package installation (ASM) 1" src="https://github.com/user-attachments/assets/17353a0f-7430-44da-adb9-ed251f9ca3d8" />
+
+<img width="1082" height="262" alt="package installation (ASM) 2" src="https://github.com/user-attachments/assets/d615efa2-04d6-4399-9143-d6be4966d5f5" />
+
+<img width="1670" height="273" alt="kmod oracleasm prerequisite installation (ASM)" src="https://github.com/user-attachments/assets/2a781e6f-5c35-4f00-baf7-edc0f6532128" />
+
+# Add below OS groups and add asmdba as secondary group to oracle user. Then create Grid user and set password 
+
+<img width="1565" height="627" alt="addition of os groups grid user creation and  change password (ASM)" src="https://github.com/user-attachments/assets/189b46d3-8ae6-4e17-b820-f650a269c1a6" />
+
+# Create the Directories for Oracle Grid installation
+
+<img width="1045" height="225" alt="Create the Directories for Oracle Grid installation (ASM)" src="https://github.com/user-attachments/assets/3b3acc79-ec93-4ca3-ad69-c7c9a08d31b7" />
+
+# Create the Directories for Oracle Database installation
+
+<img width="1124" height="126" alt="Create the Directories for Oracle Database installation (ASM)" src="https://github.com/user-attachments/assets/59608673-5701-4f33-84fd-f3dda872f69b" />
+
+#Configure oracleasm
+
+<img width="1058" height="463" alt="Configure Oracle ASM (ASM)" src="https://github.com/user-attachments/assets/014ee113-f972-4c4c-817e-6cf404038164" />
+
+# Load / initiate Oracle ASM
+
+<img width="1313" height="243" alt="initiate oracle asm (ASM)" src="https://github.com/user-attachments/assets/b5ba7716-0441-4fc5-a716-89732a008dfb" />
+
+# Add 40 GB HDD to virtual machine which we will use to create 2 partitions of 20GB each for our ASM disks.
+
+<img width="927" height="238" alt="storage addition 1" src="https://github.com/user-attachments/assets/4b87035f-5ce3-4d86-bc53-8b59009d7aff" />
+
+<img width="247" height="160" alt="storage addition 2" src="https://github.com/user-attachments/assets/5587fb96-fd89-4a16-9e1b-0f31142cc27c" />
+
+<img width="606" height="365" alt="storage addition 3" src="https://github.com/user-attachments/assets/03ffc5bb-1942-4586-ab96-9bebe5add3a7" />
+
+<img width="576" height="376" alt="storage addition 4" src="https://github.com/user-attachments/assets/801e02ec-3eac-49db-8e56-7ca27f7c3ae1" />
+
+<img width="954" height="542" alt="storage addition 5" src="https://github.com/user-attachments/assets/5eebcea0-af72-406f-a5dc-5e0635c8fb8e" />
+
+
+
+
