@@ -38,9 +38,13 @@ Changes the parameter only in the running instance's memory.
 
 # 6. How to check which parameter files required DB bounce for the changes to get reflected?
 In Oracle 19c, parameters can be identified which one requires a database restart (DB bounce) by checking the ISSYS_MODIFIABLE column in V$parameter.
+
 The ISSYS_MODIFIABLE column has three possible values:
+
 IMMEDIATE -- Can be changed immediately  --  NO
+
 FALSE  --  Cannot be changed dynamically  --  YES
+
 DEFERRED  --  Change applies to future sessions  --  NO
 
 Statement to execute:
@@ -49,10 +53,13 @@ SELECT NAME, VALUE, ISSYS_MODIFIABLE FROM V$PARAMETER ORDER BY NAME;
 # 7. How to check which parameter files which can be change dynamically ?
 
 select name,value,issys_modifiable from v$parameter where issys_modifiable in ('IMMEDIATE', 'DEFERRED'); 
+
 IMMEDIATE – The parameter can be changed immediately without restarting the database.
+
 DEFERRED – The parameter can be changed dynamically, but the change takes effect only for new sessions.
 <img width="1920" height="1012" alt="q7 1" src="https://github.com/user-attachments/assets/3835d3f0-3cf2-4630-9fd1-64ad559c504b" />
 
 # 8. How to check which parameter files cannot be changed?
+
 FALSE – Cannot be changed dynamically; requires a database restart
 <img width="1920" height="1012" alt="q8" src="https://github.com/user-attachments/assets/f892c47e-aaf8-45f3-bf17-34262c9e81c1" />
