@@ -14,7 +14,16 @@ Later Oracle updates or provides patches every quaterly basis
 
 By applying the appropriate patches, one can update the existing Oracle installation without installing the entire database software again.
 
-# What is OPatch?
+# 2. What is OPatch?
 OPatch is an Oracle utility used to apply and and manage patches.It is a command-line utility provided by Oracle.
 
 OPatch location: $ORACLE_HOME/OPatch
+
+#. 2.1. What is OPatch Version?
+OPatch itself has a version, just like Oracle Database software.
+
+The OPatch version indicates which version of the patching utility is installed in your Oracle Home.
+
+Command to check OPatch version: $ORACLE_HOME/OPatch/opatch version
+
+<img width="1920" height="358" alt="opatch utility version" src="https://github.com/user-attachments/assets/1302710e-93b2-4111-b6ed-d7c5b6b6ce13" />
