@@ -5,10 +5,10 @@
 <img width="1920" height="1012" alt="q2" src="https://github.com/user-attachments/assets/d6a9acc9-5f1e-48bb-ba3c-f3bce21b778e" />
 # 3. Create parameterfile in different location /u01 & start the DB to up and running condition.
 <img width="1920" height="847" alt="q3 1" src="https://github.com/user-attachments/assets/7c3b4b6f-bcc4-4d88-b2db-32f902ca7861" />
-# 4.How to check all parameters associated with database?
+# 4. How to check all parameters associated with database?
 <img width="1920" height="1012" alt="q4 1" src="https://github.com/user-attachments/assets/d448cd9c-3973-42a9-b557-8c27f613ca3d" />
 <img width="1920" height="815" alt="q4 2" src="https://github.com/user-attachments/assets/5e0d27a6-9187-4819-9e23-9f2f360f2704" />
-How to change specific parameters with Scope=both/spfile/memory?
+# 5. How to change specific parameters with Scope=both/spfile/memory?
 In Oracle 19c, parameters can be changed by using ALTER SYSTEM SET command with three different scope options:
 1. scope=spfile
 2. scope=both
