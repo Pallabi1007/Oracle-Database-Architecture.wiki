@@ -38,6 +38,8 @@
 
 <img width="954" height="542" alt="storage addition 5" src="https://github.com/user-attachments/assets/5eebcea0-af72-406f-a5dc-5e0635c8fb8e" />
 
+# Disk Partition
+
 
 
 
