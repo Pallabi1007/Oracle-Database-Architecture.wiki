@@ -42,7 +42,7 @@ Command to check OPatch version: **$ORACLE_HOME/OPatch/opatch version**
 
 # 3. opatch
 opatch is the actual executable command used to run the OPatch utility.
-opatch is a file which includes all the information regarding patching activity.
+opatch is a file which includes all the information regarding patching activity. Inside this file the actual patch is present which will be applied
 
 # 3.1. What is lsinventory?
 lsinventory is an OPatch command used to display the inventory information of an Oracle Home.
