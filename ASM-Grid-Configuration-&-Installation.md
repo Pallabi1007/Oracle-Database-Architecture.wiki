@@ -39,6 +39,19 @@
 <img width="954" height="542" alt="storage addition 5" src="https://github.com/user-attachments/assets/5eebcea0-af72-406f-a5dc-5e0635c8fb8e" />
 
 # Disk Partition
+Listdown the disks to check the new disk is showing or not
+
+<img width="1920" height="736" alt="command to list down disks" src="https://github.com/user-attachments/assets/d0f01446-46b8-481f-9ac2-ea8d7faad613" />
+
+As we need to have atleast 2 disk partitions  for ASM allocation, 
+
+<img width="1920" height="823" alt="disk partitioning" src="https://github.com/user-attachments/assets/e45b679c-0c63-4a95-bae7-ef31d2450bbd" />
+
+<img width="1920" height="306" alt="disk partitioning 1 1" src="https://github.com/user-attachments/assets/f94f61f1-dd7d-4187-b63a-f602e8690d60" />
+
+<img width="1920" height="550" alt="save the disk partitioning and contnue" src="https://github.com/user-attachments/assets/abf72d34-a097-48a1-bffc-c24aa7c1417f" />
+
+
 
 
 
