@@ -22,6 +22,7 @@ For Oracle home, as home user:
 Create file /tmp/patch_list_dbhome.txt with the following content:
 
 % cat /tmp/patch_list_dbhome.txt
+
 <UNZIPPED_PATCH_LOCATION>/33803476/33806152
 <UNZIPPED_PATCH_LOCATION>/33803476/33815596
 
