@@ -51,6 +51,7 @@ Create file /tmp/patch_list_dbhome.txt with the following content:
 Run OPatch command to check if enough free space is available in the Oracle home:
 
 **% $ORACLE_HOME/OPatch/opatch prereq CheckSystemSpace -phBaseFile /tmp/patch_list_dbhome.txt**
+
 The command output reports pass and fail messages as per the system space availability:
 
 <img width="1920" height="637" alt="running the txt file having patch locations" src="https://github.com/user-attachments/assets/2feba434-0a58-408f-8ff4-86f4354a369d" />
@@ -75,9 +76,26 @@ The command output reports pass and fail messages as per the system space availa
 - Listener Down
 - Applications Down
 - No LRTs'
+
+<img width="1920" height="232" alt="patching failed due to database up and running" src="https://github.com/user-attachments/assets/77bd97ea-ddd1-4d13-a5b9-5eca120529ac" />
+
+For applying patch screen installation is necessary
+
+<img width="1920" height="1012" alt="screen installation for patch apply" src="https://github.com/user-attachments/assets/ba375507-465c-4ee2-8256-401f5c8a027c" />
+
+After screen installation a screen session needs to be started which needs a naming convension
+
+<img width="1254" height="130" alt="name  screen session" src="https://github.com/user-attachments/assets/14f263bb-8b52-439e-8a3c-fb6a9da2782d" />
+
+<img width="1570" height="235" alt="screen session" src="https://github.com/user-attachments/assets/92678d72-c7ff-4cc6-894d-d90b879bc925" />
+
 Apply the patch using OPatch
 
 Execute **$ORACLE_HOME/OPatch/opatch apply**
+
+<img width="1920" height="810" alt="applying patch for 33806152" src="https://github.com/user-attachments/assets/dc0fb507-82b3-4f54-89b5-a66523e7b820" />
+
+<img width="1920" height="339" alt="image" src="https://github.com/user-attachments/assets/1cfd5a82-e3ca-4de0-b088-23bf14ecd7d8" />
 
 # Postpatching
 
@@ -86,3 +104,16 @@ Execute **$ORACLE_HOME/OPatch/opatch apply**
 - Start application
 - Run datapatch -verbose
 
+After starting the DB it is showing the current version is **19.15.0.0.0**
+
+But when the dba_registry_sqlpatch is triggered, here the current patch is not updadated and the previous one is showing.
+
+<img width="1920" height="329" alt="current patch is not showing" src="https://github.com/user-attachments/assets/61da9732-8557-47be-af48-1404d7ecbc84" />
+
+<img width="1920" height="199" alt="datapatch verbose" src="https://github.com/user-attachments/assets/3bd497fd-a224-4415-be0f-2dabb07368b0" />
+
+The command from the location $ORACLE_HOME/OPatch named "**./opatch -verbose**" updates the registry.
+
+<img width="1920" height="454" alt="finally the recent patch is showing" src="https://github.com/user-attachments/assets/2ca86c41-0c32-4d77-8c68-240b37f12373" />
+
+Finally the patch version 19.15 RU is updated successfully.
