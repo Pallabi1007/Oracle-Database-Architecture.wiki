@@ -76,7 +76,14 @@ In Oracle 19c, you can check Total, Active, and Inactive database sessions using
 
 # 10. How to identify and kill inactive session?
 
-In Oracle 19c, inactive sessions can be killed using the V$SESSION view and the **ALTER SYSTEM KILL SESSION 'SID, SERIAL#' IMMEDIATE** command.
+In Oracle 19c, inactive sessions can be identified and killed using the V$SESSION view.
+
+To identify the inactive session  the command is **select sid, serial#, username, status from v$session where status ='INACTIVE';**
+
+<img width="726" height="69" alt="q10 1" src="https://github.com/user-attachments/assets/a9af2f2e-d574-47cd-8d95-92d9627a996c" />
+
+To kill the session command is **alter system kill session 'SID, SERIAL#' immediate**
+
 
 # 11. How to kill multiple inactive session via script?
 
