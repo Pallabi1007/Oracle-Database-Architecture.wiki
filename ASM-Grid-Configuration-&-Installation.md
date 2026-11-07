@@ -181,3 +181,5 @@ Once it is done with the runInstaller, the oracle database 19c needs to be confi
 
 <img width="599" height="473" alt="database configuration (ASM) 17" src="https://github.com/user-attachments/assets/6b52d0b9-f976-430c-ac8e-72c682b84990" />
 
+**Now the machine is ready to start ASM as all the installation process has been completed**
+
