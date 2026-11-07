@@ -106,6 +106,9 @@ Execute **$ORACLE_HOME/OPatch/opatch apply**
 
 After starting the DB it is showing the current version is **19.15.0.0.0**
 
+<img width="1920" height="438" alt="Patch apply successfully shown" src="https://github.com/user-attachments/assets/c4425394-d1a9-4fec-95de-3992e17b4c8c" />
+
+
 But when the dba_registry_sqlpatch is triggered, here the current patch is not updadated and the previous one is showing.
 
 <img width="1920" height="329" alt="current patch is not showing" src="https://github.com/user-attachments/assets/61da9732-8557-47be-af48-1404d7ecbc84" />
