@@ -69,6 +69,9 @@ By doing **fdisk -l**  2 partions under /dev/sdc will be showing
 
 # Grid Installation
 
+
+
+
 Now the machine is ready for grid installation
 
 Login to grid user
