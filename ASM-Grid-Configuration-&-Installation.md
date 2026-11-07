@@ -51,6 +51,30 @@ As we need to have atleast 2 disk partitions  for ASM allocation,
 
 <img width="1920" height="550" alt="save the disk partitioning and contnue" src="https://github.com/user-attachments/assets/abf72d34-a097-48a1-bffc-c24aa7c1417f" />
 
+By doing **fdisk -l**  2 partions under /dev/sdc will be showing
+
+<img width="1920" height="460" alt="disk partitioning is showing under the new disk" src="https://github.com/user-attachments/assets/de460b33-5c45-4cb2-bcdf-2623b2a6c89c" />
+
+# Now for each partition separate ASM disks need to be created by doing
+
+  **#oracleasm createdisk DATA /dev/sdc1**
+  **#oracleasm createdisk FRA /dev/sdc2**
+
+# Now to check for both ASM disks created  a commanad need to be triggered
+
+       ** oracleasm listdisks**
+
+<img width="1920" height="199" alt="list disks" src="https://github.com/user-attachments/assets/f27b8c50-6664-427f-832d-480e4bf338f5" />
+
+
+# Grid Installation
+
+Now the machine is ready for grid installation
+
+Login to grid user
+
+<img width="1920" height="628" alt="connecting to grid user" src="https://github.com/user-attachments/assets/ab40768a-f7c0-4b41-9f8e-cbfc717b3ea8" />
+
 
 
 
