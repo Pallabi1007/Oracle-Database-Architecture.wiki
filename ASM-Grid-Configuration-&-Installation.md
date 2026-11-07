@@ -53,16 +53,18 @@ As we need to have atleast 2 disk partitions  for ASM allocation,
 
 By doing **fdisk -l**  2 partions under /dev/sdc will be showing
 
+
 <img width="1920" height="460" alt="disk partitioning is showing under the new disk" src="https://github.com/user-attachments/assets/de460b33-5c45-4cb2-bcdf-2623b2a6c89c" />
 
 # Now for each partition separate ASM disks need to be created by doing
 
   **#oracleasm createdisk DATA /dev/sdc1**
+ 
   **#oracleasm createdisk FRA /dev/sdc2**
 
 # Now to check for both ASM disks created  a commanad need to be triggered
 
-       ** oracleasm listdisks**
+       **oracleasm listdisks**
 
 <img width="1920" height="199" alt="list disks" src="https://github.com/user-attachments/assets/f27b8c50-6664-427f-832d-480e4bf338f5" />
 
@@ -71,7 +73,7 @@ By doing **fdisk -l**  2 partions under /dev/sdc will be showing
 
 Now the machine is ready for grid installation
 
-Login to grid user
+**Login to grid user**
 
 <img width="1920" height="628" alt="connecting to grid user" src="https://github.com/user-attachments/assets/ab40768a-f7c0-4b41-9f8e-cbfc717b3ea8" />
 
@@ -108,5 +110,47 @@ Now run the file named **gridSetup.sh**
 <img width="601" height="472" alt="grid infrastructure 19c installation 14" src="https://github.com/user-attachments/assets/471c81e0-6c70-4ee5-8c85-f5ff3876d0fa" />
 
 <img width="596" height="470" alt="grid infrastructure 19c installation 15" src="https://github.com/user-attachments/assets/b12bca3b-1b6c-4484-a999-0d764bce79c5" />
+
+# Now we can go forward with the database installation part for ASM
+
+**Login to Oracle user**
+
+**Unzip the oracle database 19c software**
+
+<img width="1920" height="1012" alt="unzipping oracle database to u02 location 2(ASM)" src="https://github.com/user-attachments/assets/100505f1-9e03-44de-b88f-00b7aca1a6d5" />
+
+Change the ownership from root to oracle : oinstall
+
+<img width="1920" height="420" alt="changing ownership of oracle database 1(ASM)" src="https://github.com/user-attachments/assets/a9bf86a5-ee3d-40e0-a3f9-4e56a3c7b093" />
+
+Now to install the Oracle Database software (binaries) the run Installer should be run from the $ORACLE_HOME location
+
+<img width="1920" height="1012" alt="oracle database 19c installation 1 (ASM)" src="https://github.com/user-attachments/assets/5802dfaa-f29d-449e-96d0-23b2321228ee" />
+
+then the steps to be followed as in the following images
+
+<img width="807" height="601" alt="oracle database 19c installation 2 (ASM)" src="https://github.com/user-attachments/assets/78c672fa-e672-4c42-9616-a3bd7bd40b80" />
+
+<img width="786" height="597" alt="oracle database 19c installation 3 (ASM)" src="https://github.com/user-attachments/assets/81c180a5-aac0-4eca-a383-4ae57fea600c" />
+
+<img width="794" height="593" alt="oracle database 19c installation 4 (ASM)" src="https://github.com/user-attachments/assets/83d52471-e201-4026-a814-b636afd50c61" />
+
+<img width="796" height="597" alt="oracle database 19c installation 5 (ASM)" src="https://github.com/user-attachments/assets/47326e2b-4c45-4126-b591-8f360fc87276" />
+
+<img width="798" height="589" alt="oracle database 19c installation 6 (ASM)" src="https://github.com/user-attachments/assets/5ec6057d-c286-4274-b948-38d88d810c7e" />
+
+<img width="790" height="577" alt="oracle database 19c installation 7 (ASM)" src="https://github.com/user-attachments/assets/34ac7804-7c55-44b3-b891-a0059736e600" />
+
+<img width="794" height="588" alt="oracle database 19c installation 8 (ASM)" src="https://github.com/user-attachments/assets/65aeeba9-572e-465d-9e7a-151abc6c12b2" />
+
+<img width="969" height="662" alt="oracle database 19c installation 9 (ASM)" src="https://github.com/user-attachments/assets/6d3dc0de-41f2-46b5-9f1a-dec5d4e63c9a" />
+
+<img width="794" height="589" alt="oracle database 19c installation 10 (ASM)" src="https://github.com/user-attachments/assets/871fc5d6-ea23-4db2-9b7f-8d76934b5d36" />
+
+Once it is done with the runInstaller, the oracle database 19c needs to be configured with the following steps
+
+<img width="1920" height="1012" alt="database configuration (ASM) 1" src="https://github.com/user-attachments/assets/6b4218ad-4819-4beb-a6df-350cce97c55e" />
+
+<img width="801" height="601" alt="database configuration (ASM) 2" src="https://github.com/user-attachments/assets/65d15834-d63e-4feb-a0ee-547ad054e180" />
 
 
