@@ -63,3 +63,41 @@ DEFERRED – The parameter can be changed dynamically, but the change takes effe
 
 FALSE – Cannot be changed dynamically; requires a database restart
 <img width="1920" height="1012" alt="q8" src="https://github.com/user-attachments/assets/f892c47e-aaf8-45f3-bf17-34262c9e81c1" />
+
+# 9. How to check total/active/inactive session?
+
+In Oracle 19c, you can check Total, Active, and Inactive database sessions using the **V$SESSION view**
+
+<img width="338" height="65" alt="total sessions" src="https://github.com/user-attachments/assets/aa580d37-9b04-4d03-9bc2-6975aeea17a1" />
+
+<img width="527" height="72" alt="image" src="https://github.com/user-attachments/assets/ee519ba7-218a-4f64-92c7-52d53c9b0cdf" />
+
+<img width="641" height="70" alt="image" src="https://github.com/user-attachments/assets/937ca0ea-9caa-4623-80e6-26d4fbf331b3" />
+
+# 10. How to identify and kill inactive session?
+
+In Oracle 19c, inactive sessions can be killed using the V$SESSION view and the **ALTER SYSTEM KILL SESSION 'SID, SERIAL#' IMMEDIATE** command.
+
+# 11. How to kill multiple inactive session via script?
+
+
+
+
+
+# 12. Commands to check blocking session?
+
+In Oracle Database 19c, blocking sessions and blocked sessions can be identified using the view v$session
+
+<img width="586" height="67" alt="image" src="https://github.com/user-attachments/assets/488991a2-676f-4b3f-8365-804ed914a913" />
+
+
+
+
+
+# 13. How to increase process parameters?
+
+As the issys status is 'FALSE' the alteration will come to effect after restart only
+
+<img width="794" height="443" alt="q13" src="https://github.com/user-attachments/assets/040492ee-a1c3-47c1-bf2a-5617c352c679" />
+
+#
