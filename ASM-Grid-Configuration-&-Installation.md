@@ -153,4 +153,31 @@ Once it is done with the runInstaller, the oracle database 19c needs to be confi
 
 <img width="801" height="601" alt="database configuration (ASM) 2" src="https://github.com/user-attachments/assets/65d15834-d63e-4feb-a0ee-547ad054e180" />
 
+<img width="784" height="605" alt="database configuration (ASM) 3" src="https://github.com/user-attachments/assets/46a5b63b-d6f8-4a43-9979-f0665f8495c6" />
+
+<img width="800" height="597" alt="database configuration (ASM) 4" src="https://github.com/user-attachments/assets/d5ffb485-108d-4c4d-ac77-b84234d469c5" />
+
+<img width="791" height="604" alt="database configuration (ASM) 5" src="https://github.com/user-attachments/assets/76b2315e-0a93-418c-afce-99d2e2a401d4" />
+
+<img width="601" height="473" alt="database configuration (ASM) 6" src="https://github.com/user-attachments/assets/17e671ac-187b-4eed-8299-640dbbfbb855" />
+
+<img width="598" height="475" alt="database configuration (ASM) 8" src="https://github.com/user-attachments/assets/25fde77e-83a5-454b-9795-162aea56cf99" />
+
+<img width="596" height="470" alt="database configuration (ASM) 9" src="https://github.com/user-attachments/assets/5b337980-276e-4b0b-8239-0660a01c4adb" />
+
+<img width="596" height="472" alt="database configuration (ASM) 10" src="https://github.com/user-attachments/assets/05097516-9144-4696-879d-74c2832aa618" />
+
+<img width="599" height="473" alt="database configuration (ASM) 11" src="https://github.com/user-attachments/assets/9b48bc37-6ce5-4d74-9864-e69be00c64c0" />
+
+<img width="601" height="473" alt="database configuration (ASM) 12" src="https://github.com/user-attachments/assets/71eaff26-d7c3-4d42-8dba-8d957ef7f66a" />
+
+<img width="593" height="469" alt="database configuration (ASM) 13" src="https://github.com/user-attachments/assets/e885922b-97b1-41e7-871d-db4c6ea2846c" />
+
+<img width="603" height="473" alt="database configuration (ASM) 14" src="https://github.com/user-attachments/assets/e23a3f81-c73d-4bd7-9584-5cec734a539e" />
+
+<img width="598" height="474" alt="database configuration (ASM) 15" src="https://github.com/user-attachments/assets/6065ec8e-b19a-4215-9f9e-5273fc625570" />
+
+<img width="599" height="475" alt="database configuration (ASM) 16" src="https://github.com/user-attachments/assets/e241e837-8151-4193-afa0-d1a79c179f75" />
+
+<img width="599" height="473" alt="database configuration (ASM) 17" src="https://github.com/user-attachments/assets/6b52d0b9-f976-430c-ac8e-72c682b84990" />
 
