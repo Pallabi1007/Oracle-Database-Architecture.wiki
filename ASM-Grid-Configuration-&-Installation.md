@@ -69,16 +69,31 @@ By doing **fdisk -l**  2 partions under /dev/sdc will be showing
 
 # Grid Installation
 
-
-
-
 Now the machine is ready for grid installation
 
 Login to grid user
 
 <img width="1920" height="628" alt="connecting to grid user" src="https://github.com/user-attachments/assets/ab40768a-f7c0-4b41-9f8e-cbfc717b3ea8" />
 
+Now run the file named **gridSetup.sh**
 
+<img width="596" height="68" alt="running gridsetup sh" src="https://github.com/user-attachments/assets/a9e55f06-0791-4fe4-a633-d4e4175e1219" />
+
+# The following steps given in the image should be followed one after another
+
+<img width="602" height="474" alt="grid infrastructure 19c installation 1" src="https://github.com/user-attachments/assets/c6ec7437-9ed8-4fe9-8824-c33a7b21642b" />
+
+<img width="597" height="473" alt="grid infrastructure 19c installation 2 1" src="https://github.com/user-attachments/assets/8b6235ec-32da-49ad-b35f-8bdd90e4440a" />
+
+<img width="596" height="470" alt="grid infrastructure 19c installation 3" src="https://github.com/user-attachments/assets/2d1d9b13-a23c-419b-9d9f-ab29383309fd" />
+
+<img width="599" height="470" alt="grid infrastructure 19c installation 4" src="https://github.com/user-attachments/assets/7fa0e648-97b2-4dbf-957b-78ae0908de04" />
+
+<img width="596" height="470" alt="grid infrastructure 19c installation 6" src="https://github.com/user-attachments/assets/5f278341-2ca4-4760-a628-bc5d701d1408" />
+
+<img width="598" height="473" alt="grid infrastructure 19c installation 7" src="https://github.com/user-attachments/assets/b17b8d76-92dc-41bf-9a90-83d1a38d1af8" />
+
+<img width="601" height="475" alt="grid infrastructure 19c installation 8" src="https://github.com/user-attachments/assets/76b66aaa-8dde-4165-a49b-20690a46daad" />
 
 
 
