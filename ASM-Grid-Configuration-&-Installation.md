@@ -95,6 +95,18 @@ Now run the file named **gridSetup.sh**
 
 <img width="601" height="475" alt="grid infrastructure 19c installation 8" src="https://github.com/user-attachments/assets/76b66aaa-8dde-4165-a49b-20690a46daad" />
 
+<img width="599" height="473" alt="grid infrastructure 19c installation 9" src="https://github.com/user-attachments/assets/5a71cce6-3c71-45c3-8ef0-821640cbce79" />
 
+<img width="605" height="475" alt="grid infrastructure 19c installation 10" src="https://github.com/user-attachments/assets/e1779a1c-e176-4c66-9053-8c5ae99ae089" />
+
+<img width="603" height="470" alt="grid infrastructure 19c installation 11" src="https://github.com/user-attachments/assets/cee8e3a9-e2ba-455d-bba0-f26a4a50869d" />
+
+<img width="599" height="473" alt="grid infrastructure 19c installation 12" src="https://github.com/user-attachments/assets/98544512-5724-42dc-995a-837de2041f1f" />
+
+<img width="598" height="469" alt="grid infrastructure 19c installation 13" src="https://github.com/user-attachments/assets/e5200863-588e-4652-a023-1735d4a2a2db" />
+
+<img width="601" height="472" alt="grid infrastructure 19c installation 14" src="https://github.com/user-attachments/assets/471c81e0-6c70-4ee5-8c85-f5ff3876d0fa" />
+
+<img width="596" height="470" alt="grid infrastructure 19c installation 15" src="https://github.com/user-attachments/assets/b12bca3b-1b6c-4484-a999-0d764bce79c5" />
 
 
