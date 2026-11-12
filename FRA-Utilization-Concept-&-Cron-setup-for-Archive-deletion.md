@@ -20,6 +20,25 @@ The main objective is to:
 4. Configure automatic archive log cleanup.
 5. Use RMAN and Linux Cron for scheduled maintenance.
 
+Let's understand the concepts first and then will perform the practical implementation in Oracle 19c environment.
+
+**What is FRA (Fast Recovery Area)?**
+
+FRA stands for Fast Recovery Area. It is a dedicated storage location used by Oracle Database to store recovery-related files.
+
+FRA can contain:
+- Archived redo log files.
+- RMAN backup pieces.
+- Flashback logs.
+- Control file autobackups.
+- Multiplexed control files and online redo logs, if configured there.
+- Other recovery-related files.
+
+**Why is FRA required?**
+
+FRA helps DBAs manage backup and recovery files in a centralized location. It also helps Oracle manage recovery-related storage automatically according to configured policies.
+
+
 # 2. Monitoring queries
 
 To monitor the space usage and reqired space (if use% more than 90%)
