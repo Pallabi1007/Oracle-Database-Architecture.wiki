@@ -47,4 +47,13 @@ SELECT name, space_limit/1024/1024/1024 as total_gb, space_used/1024/1024/1024 a
 
 <img width="795" height="129" alt="image" src="https://github.com/user-attachments/assets/a7b66004-2946-43df-bfac-98449f95f213" />
 
+Check FRA Utilization by File Type
+
+To identify which files are consuming FRA space:
+
+SELECT FILE_TYPE, PERCENT_SPACE_USED, PERCENT_SPACE_RECLAIMABLE, NUMBER_OF_FILES FROM V$RECOVERY_AREA_USAGE
+
+<img width="728" height="208" alt="image" src="https://github.com/user-attachments/assets/77bdcd4d-823b-46c5-ba77-2986bf77eec8" />
+
+
 
