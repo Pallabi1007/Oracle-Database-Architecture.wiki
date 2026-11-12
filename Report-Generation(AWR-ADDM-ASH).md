@@ -7,12 +7,26 @@ Let's cover the concepts and practical commands step by step for Oracle 19c data
 
 # Difference between AWR, ADDM and ASH
 
-Feature	AWR	ADDM	ASH
-Full form	Automatic Workload Repository	Automatic Database Diagnostic Monitor	Active Session History
-Function	Collects statistics	Analyzes statistics	Tracks active sessions
-Data	Historical	Analysis findings	Session activity
-Frequency	Snapshot-based	After AWR snapshots	Approximately 1 second
-Main use	Performance analysis	Root cause recommendations	Session-level troubleshooting
+- AWR = What happened?
+
+- ADDM = Why did it happen?
+
+- ASH = Which sessions were active and what were they doing?
+
+# Difference between AWR, ADDM and ASH
+
+Feature                 	AWR	                        ADDM                               	ASH
+
+Full form	  Automatic Workload Repository	     Automatic Database Diagnostic Monitor	    Active Session History
+
+Function	  Collects statistics	             Analyzes statistics	                    Tracks active sessions
+
+Data	          Historical	                     Analysis findings	                            Session activity
+
+Frequency	  Snapshot-based	             After AWR snapshots	                    Approximately 1 second
+
+Main use          Performance analysis	             Root cause recommendations	                    Session-level troubleshooting
+
 
 # 1. AWR - Automatic Workload Repository
 
@@ -50,4 +64,28 @@ At the end of the AWR report ASH and ADDM reports are also present
 
 <img width="644" height="438" alt="ASH report buttom of awr report" src="https://github.com/user-attachments/assets/c0e43360-bd70-4e70-8f5d-2a4b39c97b77" />
 
+**ASH and ADDM reports can also be generated specifically.**
 
+# 2. ASH - Active Session History
+
+ASH samples active sessions approximately once per second and records their activity.
+
+**Purpose: Identify what active sessions were doing during a particular time period.**
+
+# 2.1 ASH Report Generation – Practical
+
+To genarate ASH report the following steps should be followed
+
+<img width="778" height="439" alt="ASH report generation" src="https://github.com/user-attachments/assets/4f1a2b1b-6901-4b6d-949e-8062df8b2a35" />
+
+<img width="759" height="442" alt="ASH report generation1" src="https://github.com/user-attachments/assets/0516a5e6-38fa-433b-9801-8257ad1d9bc6" />
+
+<img width="755" height="367" alt="ASH report generation2" src="https://github.com/user-attachments/assets/8c72cb68-b7ea-4ce1-94b1-9f16ffce513f" />
+
+<img width="777" height="230" alt="ASH report generation3" src="https://github.com/user-attachments/assets/c0866b0b-f58f-4bf5-bcc1-1f86dfe50f1d" />
+
+<img width="789" height="333" alt="ASH report generation4" src="https://github.com/user-attachments/assets/2c4f20cd-0a73-417c-8e39-67e4264d35c4" />
+
+Final look of the ASH report is given in the following image 
+
+<img width="561" height="503" alt="ASH report" src="https://github.com/user-attachments/assets/b348f5ab-b65b-4ab1-b7c8-7e775a2e5433" />
