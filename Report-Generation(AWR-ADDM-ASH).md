@@ -15,17 +15,17 @@ Let's cover the concepts and practical commands step by step for Oracle 19c data
 
 # Difference between AWR, ADDM and ASH
 
-Feature                 	AWR	                        ADDM                               	ASH
+||Feature||           	||AWR||	                            ||ADDM||                              	               ||ASH||
 
-Full form	  Automatic Workload Repository	     Automatic Database Diagnostic Monitor	    Active Session History
+||Full form||	||Automatic Workload Repository||    ||Automatic Database Diagnostic Monitor||	                  ||Active Session History||
 
-Function	  Collects statistics	             Analyzes statistics	                    Tracks active sessions
+||Function||    ||Collects statistics||	             ||Analyzes statistics||	                                  ||Tracks active sessions||
 
-Data	          Historical	                     Analysis findings	                            Session activity
+||Data||        ||Historical||	                     ||Analysis findings||	                                  ||Session activity||
 
-Frequency	  Snapshot-based	             After AWR snapshots	                    Approximately 1 second
+||Frequency||	||Snapshot-based||	             ||After AWR snapshots||	                                  ||Approximately 1 second||
 
-Main use          Performance analysis	             Root cause recommendations	                    Session-level troubleshooting
+||Main use||    ||Performance analysis||             ||Root cause recommendations||	                          ||Session-level troubleshooting||
 
 
 # 1. AWR - Automatic Workload Repository
