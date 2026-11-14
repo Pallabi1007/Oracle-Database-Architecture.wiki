@@ -69,5 +69,12 @@ If nothing found then go before last 18 hours
 
 To check the archivelog of 18 hours before now,
 
+<img width="781" height="204" alt="FRA utilization 3" src="https://github.com/user-attachments/assets/090ad308-a003-4928-aa4f-fcc48e0e9679" />
+
+In this case also if archivelogs are not sufficient, we can go before 12 hours according to the retention policy which is decided from the clients' end.
+
+If there is not sufficient archivelog found within the retention policy, or else the DBA is not permitted to delete the archivelog, DBA needs to increase the size of **db_recovery_file_dest_size**
+
+<img width="735" height="206" alt="FRA utilization 4" src="https://github.com/user-attachments/assets/205384b3-51d2-4f77-b508-682aefe8abb7" />
 
 
