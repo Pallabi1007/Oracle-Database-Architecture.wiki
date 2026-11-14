@@ -5,6 +5,8 @@ The FRA is a disk location for recovery-related files (archived logs, backups,co
 
 **SHOW PARAMETER db_recovery_file_dest_size**
 
+<img width="760" height="100" alt="FRA monitoring 1" src="https://github.com/user-attachments/assets/cdba8727-3b1e-4054-a8f2-c02baf8ea488" />
+
 _**How space is managed**_
 
  - Oracle tracks usage against db_recovery_file_dest_size, not the actual filesystem.
@@ -54,6 +56,18 @@ To identify which files are consuming FRA space:
 SELECT FILE_TYPE, PERCENT_SPACE_USED, PERCENT_SPACE_RECLAIMABLE, NUMBER_OF_FILES FROM V$RECOVERY_AREA_USAGE
 
 <img width="728" height="208" alt="image" src="https://github.com/user-attachments/assets/77bdcd4d-823b-46c5-ba77-2986bf77eec8" />
+
+Again to check FRA utilization one more query can be run
+
+<img width="764" height="197" alt="FRA utilization 1" src="https://github.com/user-attachments/assets/578f8ca4-6207-458f-9cf0-0de50205c119" />
+
+If **used%** is more than 80% to reduce the percentage or increase the available space, archivelog before 24 hours needs to be deleted
+
+<img width="791" height="323" alt="FRA utilization 2" src="https://github.com/user-attachments/assets/aa4351f7-ec5e-45ba-9d66-c84fe7abff6f" />
+
+If nothing found then go before last 18 hours
+
+To check the archivelog of 18 hours before now,
 
 
 
