@@ -133,7 +133,7 @@ Cron expression
 
 _**30 1 * * * means Every day at 1:30 AM**_
 
-_**0 */6 * * * means Every 6 hours**_
+_****0 */6 * * * means Every 6 hours****_
 
 _**0 2 * * 0 means Every Sunday at 2 AM**_
 
@@ -147,6 +147,7 @@ As backup is session depandant, noone can kill the session or close the system a
 
 But crontab is not session dependant but server dependant. The process will run in the background with a beautiful command named **'nohup sh'**
 
-<img width="724" height="43" alt="image" src="https://github.com/user-attachments/assets/8c7dce54-79ec-4707-ba98-1ce986efaff4" />
+<img width="791" height="302" alt="cron setup 4(script)" src="https://github.com/user-attachments/assets/531827da-ee2e-41f7-ba14-2fb415676ea5" />
+
 
 
