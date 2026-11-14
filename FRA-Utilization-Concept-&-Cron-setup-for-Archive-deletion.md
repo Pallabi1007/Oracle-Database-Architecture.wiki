@@ -41,7 +41,7 @@ FRA can contain:
 FRA helps DBAs manage backup and recovery files in a centralized location. It also helps Oracle manage recovery-related storage automatically according to configured policies.
 
 
-# 2. Monitoring queries
+# 2. Monitoring FRA
 
 To monitor the space usage and reqired space (if use% more than 90%)
 
@@ -63,6 +63,8 @@ Again to check FRA utilization one more query can be run
 
 If **used%** is more than 80% to reduce the percentage or increase the available space, archivelog before 24 hours needs to be deleted
 
+RMAN is the recommended method for deleting archive logs because it maintains synchronization between physical files and the RMAN repository.
+
 <img width="791" height="323" alt="FRA utilization 2" src="https://github.com/user-attachments/assets/aa4351f7-ec5e-45ba-9d66-c84fe7abff6f" />
 
 If nothing found then go before last 18 hours
@@ -76,5 +78,75 @@ In this case also if archivelogs are not sufficient, we can go before 12 hours a
 If there is not sufficient archivelog found within the retention policy, or else the DBA is not permitted to delete the archivelog, DBA needs to increase the size of **db_recovery_file_dest_size**
 
 <img width="735" height="206" alt="FRA utilization 4" src="https://github.com/user-attachments/assets/205384b3-51d2-4f77-b508-682aefe8abb7" />
+
+# 3. Linux Cron Setup for Automatic Archive Log Deletion
+
+Now let's configure automatic archive log cleanup using Linux Cron.
+
+**What is Cron?**
+
+Cron is a Linux scheduling utility that executes scripts or commands automatically at a specified time.
+
+For example:
+- Every day at 1 AM.
+- Every 6 hours.
+- Every Sunday.
+- Every month.
+
+**Why Cron?**
+
+For example, 
+Suppose a full backup was taken on 20/09/2026 and incremental backup were taken on 23rd, 24th and 25/09/2026. 
+
+If the database will get currupted, as backup of 21st and 22nd are missing, the backup of next 3 days also can not get restored.
+
+To overcome this problem, linux introduced an utility tool named cron tab which helps the user to do some tasks automated
+
+To set the crontab,
+
+**Step 1: Create an RMAN cleanup script**
+
+<img width="788" height="444" alt="cron setup (script)" src="https://github.com/user-attachments/assets/bbc27d43-b1d6-424b-a598-c6f201854322" />
+
+This script:
+- Checks archive log availability.
+- Removes expired archive log records.
+- Deletes eligible archive logs older than 2 days that have been backed up at least once to disk.
+
+**Step 2: Give execution permission**
+
+<img width="745" height="105" alt="cron setup 1(script) " src="https://github.com/user-attachments/assets/9d682146-8923-446c-9c40-c681d7786fec" />
+
+**Step 3: Configure Cron job**
+
+To configure cron job the time should be configured inside the file with _**crontab -e**_ 
+
+<img width="614" height="446" alt="cron setup 2(script)" src="https://github.com/user-attachments/assets/e03c138a-36dd-4197-9db4-54dd8437c362" />
+
+<img width="689" height="92" alt="cron setup 3(script)" src="https://github.com/user-attachments/assets/7b6254db-2b27-4a09-850d-40ae2f2c6cef" />
+
+_**crontab -l**_  verifies the cronsetup which can be seen in the list.
+
+**Step 4: Understand Cron timing**
+
+Cron expression
+
+_**30 1 * * * means Every day at 1:30 AM**_
+
+_**0 */6 * * * means Every 6 hours**_
+
+_**0 2 * * 0 means Every Sunday at 2 AM**_
+
+_**0 3 * * * means Every day at 3 AM**_
+
+
+Cron setup for archive deletion is the process of scheduling an RMAN shell script through Linux Crontab to automatically crosscheck and delete eligible, backed-up archive logs at a predefined time to maintain FRA space and avoid archive destination full errors.
+
+
+As backup is session depandant, noone can kill the session or close the system at the time of backup.  
+
+But crontab is not session dependant but server dependant. The process will run in the background with a beautiful command named **'nohup sh'**
+
+<img width="724" height="43" alt="image" src="https://github.com/user-attachments/assets/8c7dce54-79ec-4707-ba98-1ce986efaff4" />
 
 
