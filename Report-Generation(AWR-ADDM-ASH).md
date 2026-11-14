@@ -74,3 +74,26 @@ To genarate ASH report the following steps should be followed
 Final look of the ASH report is given in the following image 
 
 <img width="561" height="503" alt="ASH report" src="https://github.com/user-attachments/assets/b348f5ab-b65b-4ab1-b7c8-7e775a2e5433" />
+
+# 3. ADDM - Automatic Database Diagnostic Monitor
+
+ADDM analyzes AWR data and provides recommendations to improve database performance.
+
+**Purpose: Identify root causes and suggest corrective actions.**
+
+# 3.1 ADDM Report Generation – Practical
+
+To genarate ASH report the following steps should be followed
+
+<img width="794" height="439" alt="ADDM report generation 1" src="https://github.com/user-attachments/assets/ce21b0e8-898e-4e4c-8a39-d3141a9eff0e" />
+
+<img width="791" height="436" alt="ADDM report generation 2" src="https://github.com/user-attachments/assets/71fd6187-66d1-43aa-a81d-2b3e04eea8ae" />
+
+<img width="670" height="344" alt="ADDM report generation 3" src="https://github.com/user-attachments/assets/f436c4e7-7e3f-42bb-acda-20b837e4f039" />
+
+<img width="598" height="164" alt="ADDM report generation 4" src="https://github.com/user-attachments/assets/eba86298-9c9c-4ae2-acf3-4eadd3432e5e" />
+
+**Now the ADDM report can be read from the windows shared folder which is a text file.**
+
+<img width="695" height="355" alt="ADDM report" src="https://github.com/user-attachments/assets/532bab89-1508-43f8-94d5-c0310e4ab0cc" />
+
