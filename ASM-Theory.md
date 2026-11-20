@@ -52,7 +52,7 @@ To see the parameters;
 
 Disk groups: The basic unit of management. A disk group is a collection of disks managed as one logical unit, and the database sees only the disk group name (e.g., +DATA, +FRA).
 
-<img width="196" height="220" alt="ASM theory 5" src="https://github.com/user-attachments/assets/2e08a361-bcea-4207-9f4f-78d28b8f3b4c" /
+<img width="196" height="220" alt="ASM theory 5" src="https://github.com/user-attachments/assets/6627143b-6b49-4f8d-8770-1fdab21ce950" />
 
 ASMCMD (Automatic Storage Management Command-Line Utility) is an Oracle command-line utility used by DBAs to manage and monitor ASM storage.
 
@@ -235,7 +235,7 @@ _**What happens when the database starts?**_
 
 3. Database MOUNT - Database accesses its control files from ASM.
 
-4.Database OPEN - Database accesses datafiles and online redo logs.
+4. Database OPEN - Database accesses datafiles and online redo logs.
 
 # Startup and shutdown process of ASM & ASM Configured DB
 
